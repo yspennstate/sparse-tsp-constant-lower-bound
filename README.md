@@ -1,5 +1,7 @@
 # Lower bounds for the sparse travelling salesman constant of Aldous and Krikun
 
+Zenodo: [doi:10.5281/zenodo.24430152](https://doi.org/10.5281/zenodo.24430152) (all versions).
+
 Paper and programs. Let T_m be the length of the shortest path from the origin through m distinct points of a Poisson
 process of unit intensity in R^d. Aldous and Krikun proved that T_m/m converges in probability to a constant c(0+).
 The exponential tilt of Aldous and Krikun gives
