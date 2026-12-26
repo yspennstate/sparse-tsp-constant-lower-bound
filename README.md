@@ -10,7 +10,7 @@ of paths behind this bound tends to infinity for every larger threshold, and tha
 Counting only paths that cannot be shortened by exchanging two consecutive points, it proves c(0+) > 0.32417 in the
 plane, with a transfer operator and a positive vector checked in exact integer arithmetic.
 
-- `main.tex`, `main.pdf`: the paper.
+- `main.tex`, [`main.pdf`](main.pdf): the paper.
 - `code/grid.py`: writes `grid.txt`, the integer length weights and cosine bounds (standard library only).
 - `code/cert.cpp`: finds the positive vector v, computes Mv exactly and prints the least numerator N.
 - `code/check.py`: independent check of grid.txt, v, Mv, the inequalities and the final constant (needs numpy).
